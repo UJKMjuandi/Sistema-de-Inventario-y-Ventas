@@ -1,0 +1,21 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Test artifacts
+.pytest_cache/
+.pytest_tmp/
+tests_runtime/
+
+# Local databases and runtime files
+*.db
+*.sqlite
+*.sqlite3
+
+# Virtual envs
+.venv/
+venv/
+
+# OS/editor
+.DS_Store
+Thumbs.db
